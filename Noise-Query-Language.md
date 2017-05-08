@@ -1,5 +1,3 @@
-# Noise Query Language
-
 The Noise query language is an expressive example-based syntax for finding documents, formatting and returning specific information in the documents, performing relevancy scoring, ordering and aggregations.
 
 ## Find Clause
